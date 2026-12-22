@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing the sales performance of a sports equipment store across Egyptian cities and product categories from 2016 to 2018.
 
-![Dashboard Preview](images/dashboard_preview.png)
+![Dashboard Preview](image/dashboard_preview.png)
 
 ## 🎯 Business Objective
 
@@ -50,7 +50,7 @@ sales-analysis-powerbi/
 
 ## 🧩 Data Model
 
-![Data Model](images/data_model.png)
+![Data Model](image/data_model.png)
 
 ## ⚙️ How to Use
 
